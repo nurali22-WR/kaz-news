@@ -1,0 +1,10 @@
+features,model,cv_f1_macro_mean,cv_f1_macro_std,cv_accuracy_mean,train_seconds,n_features,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_f1_weighted,features_name,model_name
+word+char,svm,0.9132,0.0115,0.9362,10.2724,238279,0.9267,0.9031,0.9051,0.9037,0.9266,TF-IDF сөздер + символдар,Linear SVM
+char,svm,0.9124,0.0124,0.9362,15.2921,138279,0.9282,0.9073,0.9081,0.9073,0.9281,TF-IDF символдар (2–5-грамм),Linear SVM
+word+char,logreg,0.9097,0.0082,0.9328,68.6802,238279,0.9259,0.9016,0.9099,0.9048,0.9261,TF-IDF сөздер + символдар,Logistic Regression
+char,logreg,0.9087,0.013,0.932,53.7055,138279,0.9228,0.8932,0.907,0.899,0.9233,TF-IDF символдар (2–5-грамм),Logistic Regression
+word,logreg,0.8994,0.0045,0.9244,11.6544,100000,0.9206,0.8928,0.9005,0.895,0.9206,TF-IDF сөздер (1–2-грамм),Logistic Regression
+word,svm,0.8985,0.0064,0.9246,1.2798,100000,0.9213,0.8958,0.8972,0.8956,0.9211,TF-IDF сөздер (1–2-грамм),Linear SVM
+word,nb,0.8338,0.0089,0.8822,0.0596,100000,0.8801,0.8901,0.8197,0.8358,0.8744,TF-IDF сөздер (1–2-грамм),Multinomial Naive Bayes
+word+char,nb,0.8252,0.0069,0.8782,0.5348,238279,0.8793,0.8946,0.8173,0.8348,0.8732,TF-IDF сөздер + символдар,Multinomial Naive Bayes
+char,nb,0.8246,0.0061,0.8762,0.2119,138279,0.8732,0.8932,0.8071,0.8274,0.867,TF-IDF символдар (2–5-грамм),Multinomial Naive Bayes
